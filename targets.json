@@ -1,0 +1,526 @@
+{
+  "baseUrl": "http://localhost:5173",
+  "format": "1",
+  "outDir": "screenshots",
+  "targets": [
+    {
+      "module": "01-Public",
+      "name": "Katalog Kursus",
+      "route": "/catalog",
+      "role": "Public",
+      "waitForSelector": ".catalog-grid, .course-card"
+    },
+    {
+      "module": "01-Public",
+      "name": "Detail Kursus Publik",
+      "route": "/courses/c6cb0d72-3d42-4b84-aa8c-1e8da65f2df1",
+      "role": "Public",
+      "waitForSelector": ".course-hero, h1"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Login",
+      "route": "/login",
+      "role": "Public",
+      "isOverlay": true,
+      "waitForSelector": "form, input[type='email']"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Registrasi",
+      "route": "/register",
+      "role": "Public",
+      "isOverlay": true,
+      "waitForSelector": "form, input[type='email']"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Lupa Kata Sandi",
+      "route": "/forgot",
+      "role": "Public",
+      "isOverlay": true,
+      "waitForSelector": "form, input[type='email']"
+    },
+    {
+      "module": "01-Public",
+      "name": "Menu Sekunder: Verifikasi Sertifikat",
+      "route": "/verify",
+      "role": "Public",
+      "waitForSelector": "form, input"
+    },
+    {
+      "module": "01-Public",
+      "name": "Menu Sekunder: Tentang EduSphere",
+      "route": "/about",
+      "role": "Public",
+      "waitForSelector": "h1, .page-heading"
+    },
+
+    {
+      "module": "02-Student-Portal",
+      "name": "Menu: Ringkasan Belajar",
+      "route": "/dashboard",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".welcome-banner, .dashboard-stats, h1"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Menu: Kursus Saya",
+      "route": "/my-courses",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".course-card, .empty-state, h1"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Menu: Jelajahi Kursus",
+      "route": "/catalog",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".catalog-grid, .course-card"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Menu: Sertifikat Saya",
+      "route": "/certificates",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".empty-state, .certificates-grid, h1"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Menu: Notifikasi",
+      "route": "/notifications",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".empty-state, .notification-card, h1"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Menu Sekunder: Verifikasi Sertifikat",
+      "route": "/verify",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "form, input"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Menu: Pengaturan Akun",
+      "route": "/profile",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "form, input"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Menu Sekunder: Tentang EduSphere",
+      "route": "/about",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "h1, .page-heading"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Ruang Belajar: Tab Materi",
+      "route": "/learn/d2cbe6be-b158-4050-b79a-c7edf6e917de",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(1)",
+      "waitForSelector": ".learning-columns, .lesson-content"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Ruang Belajar: Tab Evaluasi",
+      "route": "/learn/d2cbe6be-b158-4050-b79a-c7edf6e917de",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(2)",
+      "waitForSelector": ".page-tabs button"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Ruang Belajar: Tab Tugas",
+      "route": "/learn/d2cbe6be-b158-4050-b79a-c7edf6e917de",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(3)",
+      "waitForSelector": ".page-tabs button"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Ruang Belajar: Tab Diskusi",
+      "route": "/learn/d2cbe6be-b158-4050-b79a-c7edf6e917de",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(4)",
+      "waitForSelector": ".page-tabs button"
+    },
+    {
+      "module": "02-Student-Portal",
+      "name": "Ruang Belajar: Tab Nilai",
+      "route": "/learn/d2cbe6be-b158-4050-b79a-c7edf6e917de",
+      "role": "Peserta Didik",
+      "cookies": [
+        { "name": "edu_session", "value": "a0fd4fc660450af13dbca8be437e7560e63eb2f27468bc24807dde0fb7cba458", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(5)",
+      "waitForSelector": ".page-tabs button"
+    },
+
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Menu: Ringkasan Pengajar",
+      "route": "/dashboard",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".welcome-banner, h1"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Menu: Kelola Kursus",
+      "route": "/my-courses",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".course-card, .empty-state, h1"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Menu: Jelajahi Kursus",
+      "route": "/catalog",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".catalog-grid, .course-card"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Menu: Notifikasi",
+      "route": "/notifications",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".empty-state, .notification-card, h1"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Menu Sekunder: Verifikasi Sertifikat",
+      "route": "/verify",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "form, input"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Menu: Pengaturan Akun",
+      "route": "/profile",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "form, input"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Menu Sekunder: Tentang EduSphere",
+      "route": "/about",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "h1, .page-heading"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Studio Pengajar: Tab Informasi",
+      "route": "/manage/c6cb0d72-3d42-4b84-aa8c-1e8da65f2df1",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(1)",
+      "waitForSelector": "form.form-stack, h2"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Studio Pengajar: Tab Kurikulum",
+      "route": "/manage/c6cb0d72-3d42-4b84-aa8c-1e8da65f2df1",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(2)",
+      "waitForSelector": ".page-tabs button"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Studio Pengajar: Tab Evaluasi",
+      "route": "/manage/c6cb0d72-3d42-4b84-aa8c-1e8da65f2df1",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(3)",
+      "waitForSelector": ".page-tabs button"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Studio Pengajar: Tab Tugas",
+      "route": "/manage/c6cb0d72-3d42-4b84-aa8c-1e8da65f2df1",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(4)",
+      "waitForSelector": ".page-tabs button"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Studio Pengajar: Tab Penilaian",
+      "route": "/manage/c6cb0d72-3d42-4b84-aa8c-1e8da65f2df1",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(5)",
+      "waitForSelector": ".page-tabs button"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Studio Pengajar: Tab Peserta",
+      "route": "/manage/c6cb0d72-3d42-4b84-aa8c-1e8da65f2df1",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(6)",
+      "waitForSelector": ".page-tabs button"
+    },
+    {
+      "module": "03-Instructor-Portal",
+      "name": "Studio Pengajar: Tab Diskusi",
+      "route": "/manage/c6cb0d72-3d42-4b84-aa8c-1e8da65f2df1",
+      "role": "Pengajar",
+      "cookies": [
+        { "name": "edu_session", "value": "cfa8f3a3d18446a27574b009643b51868b6193d3874d0f072c55c31e1c87ecc5", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(7)",
+      "waitForSelector": ".page-tabs button"
+    },
+
+    {
+      "module": "04-Admin-Panel",
+      "name": "Menu: Ringkasan Administrator",
+      "route": "/dashboard",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".welcome-banner, h1"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Menu: Kelola Kursus",
+      "route": "/my-courses",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".course-card, .empty-state, h1"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Menu: Jelajahi Kursus",
+      "route": "/catalog",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".catalog-grid, .course-card"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Menu: Notifikasi",
+      "route": "/notifications",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": ".empty-state, .notification-card, h1"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Menu: Administrasi - Tab Pengguna",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(1)",
+      "waitForSelector": "table, .empty-state"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Aksi Tab 1: Modal Tambah Pengguna",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(1)",
+      "clickSelector": "button:has-text('Tambah pengguna')",
+      "isOverlay": true,
+      "waitForSelector": ".modal-surface"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Administrasi: Tab Kursus",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(2)",
+      "waitForSelector": "table, .empty-state"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Administrasi: Tab Kategori",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(3)",
+      "waitForSelector": "table, .empty-state"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Administrasi: Tab Sertifikat",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(4)",
+      "waitForSelector": "table, .empty-state"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Administrasi: Tab Moderasi",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(5)",
+      "waitForSelector": "article, .empty-state, h2"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Administrasi: Tab Laporan",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(6)",
+      "waitForSelector": "table, .empty-state"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Administrasi: Tab Audit",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(7)",
+      "waitForSelector": "table, .empty-state"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Administrasi: Tab Pengaturan",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(8)",
+      "waitForSelector": "form, .check-label"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Administrasi: Tab Transaksi",
+      "route": "/admin",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "tabSelector": ".page-tabs button:nth-child(9)",
+      "waitForSelector": ".notice"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Menu Sekunder: Verifikasi Sertifikat",
+      "route": "/verify",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "form, input"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Menu: Pengaturan Akun",
+      "route": "/profile",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "form, input"
+    },
+    {
+      "module": "04-Admin-Panel",
+      "name": "Menu Sekunder: Tentang EduSphere",
+      "route": "/about",
+      "role": "Administrator",
+      "cookies": [
+        { "name": "edu_session", "value": "94e5b396277489e08547a34836a3969dde1f435782c1664c2e075dd3e7644a86", "domain": "localhost", "path": "/" }
+      ],
+      "waitForSelector": "h1, .page-heading"
+    }
+  ]
+}

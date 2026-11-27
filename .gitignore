@@ -1,0 +1,33 @@
+# Environment
+.env
+.env*.local
+!.env.example
+
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Build & Cache
+dist/
+.next/
+target/
+*.tsbuildinfo
+
+# Data & Backups
+data/
+backups/
+
+# Testing & Coverage
+coverage/
+test-results/
+playwright-report/
+
+# Logs
+*.log
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
